@@ -1,0 +1,3 @@
+Timestamp,Total Tests,Pass Rate (%),P50 Latency (s),P95 Latency (s),Total Cost ($)
+2026-06-02 01:36:41,20,10.0,8.84,11.71,0.00060
+2026-06-02 02:02:30,20,20.0,6.03,33.89,0.00015
