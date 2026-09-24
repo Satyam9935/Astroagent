@@ -1,4 +1,4 @@
-# Aradhana: AI Astrology Agent
+AI Astrology Agent
 
 ## Architecture Overview
 This is a full-stack, streaming AI astrology agent. 
